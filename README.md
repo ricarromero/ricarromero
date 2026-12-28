@@ -1,6 +1,6 @@
 # Hola, soy Ricardo Romero 👋
 
-Estudiante de 4.º año de la Licenciatura en Ciencias de la Computación (Universidad Nacional de San Juan) y Técnico Maestro Mayor de Obras.
+Estudiante de 4.º año de la Licenciatura en Sistemas de Información (Universidad Nacional de San Juan) y Técnico Maestro Mayor de Obras.
 
 Desarrollo sistemas de gestión con foco en trazabilidad, control de accesos y manejo cuidadoso de los datos. Quiero especializarme en **ciberseguridad** y trabajar con tecnología para la **industria minera**.
 
