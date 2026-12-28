@@ -1,88 +1,30 @@
 # Hola, soy Ricardo Romero 👋
 
-[🌐 Portfolio](https://portfolio-romero-ricardo.vercel.app/) · [📧 Email](mailto:ricardooromero15@gmail.com)
+Estudiante de 4.º año de la Licenciatura en Ciencias de la Computación (Universidad Nacional de San Juan) y Técnico Maestro Mayor de Obras.
 
-Soy estudiante de Licenciatura en Ciencias de la Computación en la Universidad Nacional de San Juan.
+Desarrollo sistemas de gestión con foco en trazabilidad, control de accesos y manejo cuidadoso de los datos. Quiero especializarme en **ciberseguridad** y trabajar con tecnología para la **industria minera**.
 
-Me interesa el desarrollo web, la automatización con IA y la creación de sistemas útiles para empresas, negocios y problemáticas reales. Actualmente estoy desarrollando proyectos con enfoque en gestión, control de accesos y soluciones digitales para el sector minero.
+📍 San Juan, Argentina · [LinkedIn](https://linkedin.com/in/ricardo-octavio-romero-896860263) · [Email](mailto:ricardooromero15@gmail.com)
 
-## 🚀 Sobre mí
+## Proyectos
 
-- 🎓 Estudiante de Ciencias de la Computación
-- 💻 Programador junior orientado al desarrollo web
-- ⚙️ Interesado en sistemas de gestión, automatización e IA aplicada
-- 📍 San Juan, Argentina
-- 🏗️ Enfocado en soluciones tecnológicas para minería, empresas y negocios locales
+| Proyecto | Qué hace | Tecnologías |
+|---|---|---|
+| [**DocLex PDF**](https://github.com/ricarromero/Legal_PDF_Compressor_y_OCR) · [demo](https://doclex.vercel.app/) | Comprime PDF y reconoce texto escaneado dentro del navegador, sin subir los documentos a un servidor. En uso en un estudio jurídico. | React, Vite, PDF.js, Tesseract.js |
+| [**MineSafe Tracker**](https://github.com/ricarromero/minesafe-tracker-case-study) | Registro de incidentes mineros, acciones correctivas, roles y auditoría de cambios. | Next.js, TypeScript, Supabase |
+| [**Control de ingreso con QR**](https://github.com/ricarromero/sistema-control-ingreso-qr-case-study) | Entradas y salidas de personal con credenciales QR, roles y bitácora de auditoría. | Next.js, TypeScript, Supabase |
+| [**Liga Universitaria**](https://github.com/ricarromero/categoria-A) · [sitio](https://ligauniversitaria.vercel.app/) | Resultados, tablas y estadísticas de una liga de fútbol. Proyecto independiente, no oficial. | JavaScript, Node.js, Vercel |
 
-## 🛠️ Tecnologías
+De MineSafe y el control con QR publico la presentación del proyecto; el código está en repositorios privados.
 
-### Frontend
+## Tecnologías
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- HTML
-- CSS
-- JavaScript
+- **Lenguajes:** Python, Java, C++, JavaScript, TypeScript, SQL
+- **Web:** React, Next.js, Tailwind CSS, HTML, CSS
+- **Datos y servicios:** Supabase (PostgreSQL), Firebase, integración de APIs
+- **Herramientas:** Git, GitHub, Vercel
 
-### Backend
+## Formación en curso
 
-- API Routes de Next.js
-- Firebase
-- SQL básico
-
-### Otros conocimientos
-
-- Git y GitHub
-- Programación Orientada a Objetos
-- Estructuras de datos
-- Metodologías ágiles / Scrum
-
-## 📌 Proyectos destacados
-
-### [MineSafe Tracker](https://github.com/ricaarromero/minesafe-tracker-case-study)
-Sistema web para registrar, gestionar y auditar incidentes en operaciones mineras.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · Supabase · Recharts  
-**Código fuente:** Privado · **Repositorio público:** Case Study
-
----
-
-### [Sistema de control de ingreso de personal con QR](https://github.com/ricaarromero/sistema-control-ingreso-qr-case-study)
-Aplicación web para controlar ingreso y egreso de personal mediante códigos QR dinámicos.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · API Routes · Supabase  
-**Código fuente:** Privado · **Repositorio público:** Case Study
-
----
-
-### [Legal PDF Compressor & OCR](https://github.com/ricarromero/Legal_PDF_Compressor_y_OCR)
-
-Aplicación web para comprimir PDFs y aplicar OCR localmente, pensada para documentos jurídicos, expedientes escaneados y presentaciones digitales con límite de peso.
-
-**Stack:** React · Vite · PDF.js · jsPDF · Tesseract.js · CSS  
-**Enfoque:** LegalTech · OCR · Compresión de PDFs · Procesamiento local
-
----
-
-### [Sistema de gestión de turnos con chatbot de WhatsApp](https://github.com/ricaarromero/chatbot-turnos-whatsapp-case-study)
-Sistema para agendamiento de turnos mediante chatbot de WhatsApp y panel administrativo privado.
-
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · API Routes · Supabase  
-**Código fuente:** Privado · **Repositorio público:** Case Study
-
-## 📚 Actualmente aprendiendo
-
-- Desarrollo web con Next.js
-- Buenas prácticas en TypeScript
-- Automatizaciones con IA
-- Integración de sistemas con APIs
-- Mejora de arquitectura y organización de proyectos
-
-## 📫 Contacto
-
-- Portfolio: [Ver portfolio](https://portfolio-romero-ricardo.vercel.app/)
-- Email: [ricardooromero15@gmail.com](mailto:ricardooromero15@gmail.com)
-- Ubicación: San Juan, Argentina
-
+- Fundamentos de redes, en la carrera
+- Introducción a Ciberseguridad, Ciencia de Datos e IA Moderna (Cisco Networking Academy)
