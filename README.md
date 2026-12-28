@@ -14,9 +14,8 @@ Desarrollo sistemas de gestión con foco en trazabilidad, control de accesos y m
 | [**MineSafe Tracker**](https://github.com/ricarromero/minesafe-tracker-case-study) | Registro de incidentes mineros, acciones correctivas, roles y auditoría de cambios. | Next.js, TypeScript, Supabase |
 | [**Control de ingreso con QR**](https://github.com/ricarromero/sistema-control-ingreso-qr-case-study) | Entradas y salidas de personal con credenciales QR, roles y bitácora de auditoría. | Next.js, TypeScript, Supabase |
 | [**Liga Universitaria**](https://github.com/ricarromero/categoria-A) · [sitio](https://ligauniversitaria.vercel.app/) | Resultados, tablas y estadísticas de una liga de fútbol. Proyecto independiente, no oficial. | JavaScript, Node.js, Vercel |
-| [**Turnos por WhatsApp**](https://github.com/ricarromero/chatbot-turnos-whatsapp-case-study) | Chatbot y panel para gestionar turnos. | Next.js, TypeScript, WhatsApp Cloud API |
 
-De MineSafe, el control con QR y los turnos por WhatsApp publico la presentación del proyecto; el código está en repositorios privados.
+De MineSafe y el control con QR publico la presentación del proyecto; el código está en repositorios privados.
 
 ## Tecnologías
 
